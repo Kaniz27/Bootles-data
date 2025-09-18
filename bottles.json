@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "brand": "Nike",
+    "capacity": "1L",
+    "material": "Plastic",
+    "color": "Pink",
+    "price": 250,
+    "weight": "200g",
+    "hotColdSupporter": false,
+   "image": "https://i.imgur.com/abc123.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Adidas",
+    "capacity": "750ml",
+    "material": "Steel",
+    "color": "Black",
+    "price": 500,
+    "weight": "350g",
+    "hotColdSupporter": true,
+    "image": "https://example.com/adidas-bottle.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Puma",
+    "capacity": "500ml",
+    "material": "Glass",
+    "color": "Blue",
+    "price": 300,
+    "weight": "400g",
+    "hotColdSupporter": false,
+    "image": "https://example.com/puma-bottle.jpg"
+  }
+]
